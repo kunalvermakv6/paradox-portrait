@@ -1,0 +1,6 @@
+{
+  "prompt": "Top-down view, no perspective. 3×4 grid of circular rod clusters on deep navy. Inside EVERY cluster: left half is dark blue, right half is bright white. All 12 clusters identical — dark left, bright right. Across the WHOLE GRID: the top-right cluster glows brightest overall. Moving toward bottom-left, each cluster becomes progressively darker overall. The bottom-left cluster is almost entirely dark navy. Strict top-down. Cold, clinical, silver and navy. No text, numbers, labels, axes, or chart elements.",
+  "model": "DALL-E 3",
+  "paradox": "The Ecological Fallacy",
+  "visual_logic": "Each cluster shows brightness rising leftward; across the grid, brightness falls top-to-bottom. Local and global gradients occupy the same space on different axes, simultaneously true and irreconcilable."
+}
